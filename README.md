@@ -98,48 +98,47 @@ For example:
 
 **Revenue Growth**
 
-\[
+$$
 Revenue\ Growth_t =
-\frac{Revenue_t-Revenue_{t-1}}
+\frac{Revenue_t - Revenue_{t-1}}
 {Revenue_{t-1}}
-\]
+$$
 
 **Earnings Growth**
 
-\[
+$$
 Earnings\ Growth_t =
-\frac{Earnings_t-Earnings_{t-1}}
+\frac{Earnings_t - Earnings_{t-1}}
 {Earnings_{t-1}}
-\]
+$$
 
 **Net Margin**
 
-\[
+$$
 Net\ Margin =
 \frac{Earnings}{Revenue}
-\]
+$$
 
 **Debt Ratio**
 
-\[
+$$
 Debt\ Ratio =
 \frac{Total\ Debt}{Net\ Assets}
-\]
+$$
 
 **Liability Ratio**
 
-\[
+$$
 Liability\ Ratio =
 \frac{Total\ Liabilities}{Net\ Assets}
-\]
+$$
 
 **Cash-to-Assets Ratio**
 
-\[
+$$
 Cash\ Ratio =
 \frac{Cash\ on\ Hand}{Total\ Assets}
-\]
-
+$$
 ---
 
 # Exploratory Analysis
